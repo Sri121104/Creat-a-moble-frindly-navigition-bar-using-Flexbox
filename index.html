@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Creat a moble-frindly navigition bar using Flexbox</title>
+    <style>
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: skyblue;
+            padding: 10px;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            font-size:20px;
+        }
+        .navbar a:hover {
+            background-color: black;
+        }
+        .navbar .logo{
+        color:white;
+        flex-grow:3;
+        font-size:20px;
+    </style>
+</head>
+<body>
+    <div class="navbar">
+    <nav class="logo">My Site</nav>
+        <a href="#">Home</a>
+         <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+  
+    </div>
+</body>
+</html>
